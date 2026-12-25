@@ -12,6 +12,7 @@ ditto device/Build/Products/Debug-iphoneos/Leonida.app Payload/Leonida.app
 test -n "$(find Payload -name pins.json -print -quit)"
 test -n "$(find Payload -name dt_backend.py -print -quit)"
 test -n "$(find Payload -path "*cryptography*" -name "*.py" -print -quit)"
-echo "PS5 engine and cryptography are inside the app."
+plutil -extract NSLocalNetworkUsageDescription raw Payload/Leonida.app/Info.plist
+echo "PS5 engine, cryptography and local network permission are inside the app."
 ditto -c -k --keepParent Payload ../artifacts/Leonida-unsigned.ipa
 unzip -tq ../artifacts/Leonida-unsigned.ipa

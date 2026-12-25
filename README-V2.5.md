@@ -50,7 +50,7 @@ Private developer installation can be done using an Apple ID and Xcode. TestFlig
 
 ## Optional automatic discovery
 
-Only after Apple approves `com.apple.developer.networking.multicast` for your app and the provisioning profile includes it, add the following within `[tool.briefcase.app.leonida.iOS.app]` in `mobile/pyproject.toml`:
+Only after Apple approves `com.apple.developer.networking.multicast` for your app and the provisioning profile includes it, add the following within `[tool.briefcase.app.leonida.iOS]` in `mobile/pyproject.toml`:
 
 ```toml
 entitlement."com.apple.developer.networking.multicast" = true

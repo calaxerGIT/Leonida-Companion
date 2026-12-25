@@ -16,7 +16,5 @@ requires = ["certifi", "cryptography==47.0.0"]
 
 [tool.briefcase.app.leonida.iOS]
 requires = ["toga-iOS>=0.5,<0.6"]
-
-[tool.briefcase.app.leonida.iOS.app]
 info.NSLocalNetworkUsageDescription = "Leonida connects to your own PlayStation 5 to download selected game saves on your Wi-Fi network."
 info.NSAppTransportSecurity.NSAllowsLocalNetworking = true

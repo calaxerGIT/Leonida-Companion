@@ -38,7 +38,7 @@ def prepare(source=None, broadcast=False):
         if broadcast:
             import tomllib
             config=tomllib.loads((ROOT/"pyproject.toml").read_text())
-            entitlement=config["tool"]["briefcase"]["app"]["leonida"]["iOS"]["app"].get("entitlement",{})
+            entitlement=config["tool"]["briefcase"]["app"]["leonida"]["iOS"].get("entitlement",{})
             if entitlement.get("com.apple.developer.networking.multicast") is not True:
                 raise SystemExit("Enable the Apple-approved multicast entitlement in pyproject.toml first.")
             marker.touch()
