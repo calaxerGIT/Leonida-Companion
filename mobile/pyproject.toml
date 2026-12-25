@@ -1,6 +1,6 @@
 [tool.briefcase]
 project_name = "Leonida Companion"
-bundle = "com.leonida"
+bundle = "com.leonidacompanion"
 version = "2.5.0"
 author = "Leonida"
 # Existing application licensing is unspecified; this is a private build.
