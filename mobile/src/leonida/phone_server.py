@@ -1,10 +1,55 @@
 """Private in-app HTTP transport for the existing interface. Never binds Wi-Fi."""
-import hmac, json, pathlib, secrets, threading, urllib.parse
+import hmac, ipaddress, json, pathlib, secrets, socket, threading, time, urllib.parse
 import garlic_bridge as bridge
 import ps5_transfer as desktop
 from . import phone_transfer
 
 PORT = 18765  # Stable WebView origin preserves the existing local progress storage.
+SRCH = b"SRCH * HTTP/1.1\ndevice-discovery-protocol-version:00030000\n"
+
+def phone_ip():
+    """The phone's own Wi-Fi address. connect() on UDP sends nothing."""
+    for probe in ("192.168.1.1", "10.0.0.1", "172.16.0.1"):
+        try:
+            with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+                s.connect((probe, 9))
+                ip = s.getsockname()[0]
+            return desktop.lan_ip(ip)
+        except (OSError, desktop.TransferError):
+            continue
+    raise desktop.TransferError("Join the same Wi-Fi as your PS5, then scan again.")
+
+def sweep(own=None, wait=3.0):
+    """Find a PS5 without broadcast: ask every address on the phone's /24 directly.
+    Unicast needs only Local Network permission, not Apple's multicast entitlement."""
+    own = own or phone_ip()
+    net = ipaddress.IPv4Network(own + "/24", strict=False)
+    found = {}
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        for round_ in range(2):  # second pass catches replies lost to the permission prompt
+            for host in net.hosts():
+                target = str(host)
+                if target == own:
+                    continue
+                try:
+                    s.sendto(SRCH, (target, 1006))
+                except OSError:
+                    time.sleep(0.01)
+                if int(host) % 32 == 0:
+                    time.sleep(0.005)
+            end = time.monotonic() + wait / 2
+            while time.monotonic() < end and len(found) < 16:
+                s.settimeout(max(0.05, end - time.monotonic()))
+                try:
+                    data, addr = s.recvfrom(8192)
+                except (socket.timeout, OSError):
+                    break
+                row = desktop.response_info(data, addr[0])
+                if row:
+                    found[row["ip"]] = row
+            if found:
+                break
+    return list(found.values())
 
 def start(app_root, open_url, allow_broadcast=False, port=PORT):
     bridge.APP = pathlib.Path(app_root)
@@ -13,7 +58,7 @@ def start(app_root, open_url, allow_broadcast=False, port=PORT):
     original_discover = desktop.discover
     def discover(ip=None):
         if ip is None and not allow_broadcast:
-            raise desktop.TransferError("Enter the PS5 IPv4 address and tap Check IP. Automatic discovery needs the iOS multicast entitlement.")
+            return sweep()
         return original_discover(ip)
     desktop.discover = discover
     token = secrets.token_urlsafe(32)
@@ -26,7 +71,7 @@ def start(app_root, open_url, allow_broadcast=False, port=PORT):
             if method == "GET" and path == "native/status":
                 try:
                     self.allowed()
-                    return self.send_json(200,{"native":True,"broadcast":allow_broadcast,"engine":desktop.ready()})
+                    return self.send_json(200,{"native":True,"broadcast":True,"scan":"broadcast" if allow_broadcast else "sweep","engine":desktop.ready()})
                 except bridge.BridgeError as e: return self.send_json(e.status,{"error":str(e)})
             if method == "POST" and path == "native/open":
                 try:

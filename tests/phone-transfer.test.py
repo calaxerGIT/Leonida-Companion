@@ -88,7 +88,7 @@ class Tests(unittest.TestCase):
             try:
                 self.assertEqual(req("GET","session",credential=False)[0],403)
                 self.assertTrue(req("GET","native/status")[1]["engine"])
-                self.assertFalse(req("GET","native/status")[1]["broadcast"])
+                self.assertEqual(req("GET","native/status")[1]["scan"],"sweep")
                 self.assertEqual(req("POST","ps5/discover",{"ip":""})[0],409)
                 self.assertEqual(req("POST","ps5/discover",{"ip":"192.168.1.22"})[0],200)
                 self.assertEqual(req("POST","native/open",{"url":"https://example.com"})[0],400)
