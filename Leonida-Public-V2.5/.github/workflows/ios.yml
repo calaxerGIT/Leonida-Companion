@@ -1,0 +1,28 @@
+name: Build Leonida iPhone IPA
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: leonida-ios-build
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Build unsigned iPhone package
+        run: bash mobile/cloud-build.sh
+      - name: Upload unsigned IPA
+        uses: actions/upload-artifact@v4
+        with:
+          name: Leonida-iPhone-IPA
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 7
