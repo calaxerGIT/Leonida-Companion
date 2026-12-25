@@ -1,0 +1,27 @@
+workflows:
+  leonida-iphone:
+    name: Build Leonida iPhone IPA
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      xcode: latest
+    scripts:
+      - name: Show Mac and Xcode
+        script: |
+          uname -m
+          sw_vers
+          xcodebuild -version
+      - name: Set up Python 3.13
+        script: |
+          curl -LsSf https://astral.sh/uv/install.sh | sh
+          export PATH="$HOME/.local/bin:$PATH"
+          uv python install 3.13
+          uv venv --seed -p 3.13 "$CM_BUILD_DIR/.venv"
+      - name: Build unsigned iPhone package
+        script: |
+          source "$CM_BUILD_DIR/.venv/bin/activate"
+          python --version
+          bash mobile/cloud-build.sh
+    artifacts:
+      - artifacts/*.ipa
+      - mobile/logs/**
