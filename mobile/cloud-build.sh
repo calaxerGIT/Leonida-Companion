@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")"
-cp -R ../app src/leonida/
+python prepare.py
 python -m pip install briefcase
 briefcase create iOS --no-input
 briefcase build iOS --no-input
@@ -10,5 +10,8 @@ xcodebuild -project "$proj" -scheme Leonida -configuration Debug -sdk iphoneos -
 mkdir -p Payload ../artifacts
 ditto device/Build/Products/Debug-iphoneos/Leonida.app Payload/Leonida.app
 test -n "$(find Payload -name pins.json -print -quit)"
+test -n "$(find Payload -name dt_backend.py -print -quit)"
+test -n "$(find Payload -path "*cryptography*" -name "*.py" -print -quit)"
+echo "PS5 engine and cryptography are inside the app."
 ditto -c -k --keepParent Payload ../artifacts/Leonida-unsigned.ipa
 unzip -tq ../artifacts/Leonida-unsigned.ipa

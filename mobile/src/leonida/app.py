@@ -1,24 +1,32 @@
-import pathlib, threading, functools, http.server
+import pathlib, os, sys
 import toga
-
-class Static(http.server.SimpleHTTPRequestHandler):
-    def list_directory(self, path):
-        self.send_error(403)
-    def log_message(self, *args):
-        pass
 
 class Leonida(toga.App):
     def startup(self):
-        root = pathlib.Path(__file__).parent / "app"
-        handler = functools.partial(Static, directory=str(root))
+        root = pathlib.Path(__file__).resolve().parent
+        # Entrypoints and verified engine are embedded at build time.
+        sys.path.insert(0,str(root / "server"))
+        sys.path.insert(0,str(root / "engine"))
+        import certifi
+        os.environ["SSL_CERT_FILE"] = certifi.where()
+        from .phone_server import start
         self.main_window = toga.MainWindow(title="Leonida")
-        try:
-            self.server = http.server.ThreadingHTTPServer(("127.0.0.1",18765), handler)
-            threading.Thread(target=self.server.serve_forever,daemon=True).start()
-            self.main_window.content = toga.WebView(url="http://127.0.0.1:18765/")
-        except OSError:
-            self.main_window.content = toga.Label("Local port unavailable. Restart Leonida.")
+        self.main_window.content = toga.Label("Starting Leonida…")
         self.main_window.show()
+        try:
+            self.server, url = start(root / "app", self.open_garlic,
+                                      allow_broadcast=(root / "broadcast-enabled").is_file())
+            self.webview = toga.WebView(url=url)
+            self.main_window.content = self.webview
+        except Exception:
+            self.main_window.content = toga.Label("Leonida could not start its phone-local networking engine. Rebuild or restart the app.",style=toga.style.Pack(padding=20))
+    def open_garlic(self,url):
+        def open_on_main():
+            from rubicon.objc import ObjCClass
+            UIApplication = ObjCClass("UIApplication")
+            NSURL = ObjCClass("NSURL")
+            UIApplication.sharedApplication.openURL_options_completionHandler_(NSURL.URLWithString_(url), {}, None)
+        self.loop.call_soon_threadsafe(open_on_main)
 
 def main():
     return Leonida()

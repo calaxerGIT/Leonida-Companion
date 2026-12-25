@@ -1,0 +1,8 @@
+build/
+dist/
+.venv/
+src/leonida/engine/
+src/leonida/app/
+src/leonida/server/
+src/leonida/broadcast-enabled
+__pycache__/

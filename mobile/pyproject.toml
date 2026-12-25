@@ -3,6 +3,8 @@ project_name = "Leonida Companion"
 bundle = "com.leonida"
 version = "2.5.0"
 author = "Leonida"
+# Existing application licensing is unspecified; this is a private build.
+# The separately fetched GPL engine retains its own license.
 license = "LicenseRef-Unspecified"
 description = "Local save and progress companion"
 
@@ -10,9 +12,11 @@ description = "Local save and progress companion"
 formal_name = "Leonida"
 description = "Leonida game progress companion"
 sources = ["src/leonida"]
-requires = []
+requires = ["certifi", "cryptography>=45,<51"]
 
 [tool.briefcase.app.leonida.iOS]
 requires = ["toga-iOS>=0.5,<0.6"]
 
+[tool.briefcase.app.leonida.iOS.app]
+info.NSLocalNetworkUsageDescription = "Leonida connects to your own PlayStation 5 to download selected game saves on your Wi-Fi network."
 info.NSAppTransportSecurity.NSAllowsLocalNetworking = true
