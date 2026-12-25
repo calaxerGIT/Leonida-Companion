@@ -1,19 +1,30 @@
 name: Build Leonida iPhone IPA
 on:
   workflow_dispatch:
+    inputs:
+      runner:
+        description: Mac to build on (Intel usually has no queue)
+        type: choice
+        default: macos-15-intel
+        options:
+          - macos-15-intel
+          - macos-15
+          - macos-26
 permissions:
   contents: read
 concurrency:
-  group: leonida-ios-build-26
+  group: leonida-ios-build
   cancel-in-progress: false
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: ${{ inputs.runner || 'macos-15-intel' }}
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
+      - name: Show Mac and Xcode
+        run: uname -m; sw_vers; xcodebuild -version
       - uses: actions/setup-python@v5
         with:
           python-version: '3.13'
