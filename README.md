@@ -1,5 +1,5 @@
 # Leonida Companion
-Unofficial fan companion for maps, checklists and local progress. V2.5 adds a native iPhone app that can connect straight to your own PS5 over Wi-Fi (manual IP, read-only, not yet tested on real hardware). The web edition supports decoded save files and companion backups. See README-V2.5.md.
+Gaming companion app with maps, checklists and local progress. V2.5 adds a native iPhone app that can find and connect to your own PS5 over Wi-Fi (read-only). The web edition supports decoded save files and companion backups. See README-V2.5.md.
 
 For the web edition run `python -m http.server 8000 --bind 127.0.0.1 --directory app` from this directory and open http://127.0.0.1:8000.
 
