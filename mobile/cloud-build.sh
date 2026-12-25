@@ -3,7 +3,7 @@ set -euo pipefail
 cd "$(dirname "$0")"
 python prepare.py
 python -m pip install briefcase
-briefcase create iOS --no-input
+briefcase create iOS --no-input -vv
 briefcase build iOS --no-input
 proj="$(find build -name Leonida.xcodeproj -print -quit)"
 xcodebuild -project "$proj" -scheme Leonida -configuration Debug -sdk iphoneos -destination 'generic/platform=iOS' -derivedDataPath "$PWD/device" CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=- EXPANDED_CODE_SIGN_IDENTITY=- build

@@ -12,7 +12,7 @@ description = "Local save and progress companion"
 formal_name = "Leonida"
 description = "Leonida game progress companion"
 sources = ["src/leonida"]
-requires = ["certifi", "cryptography>=45,<51"]
+requires = ["certifi", "cryptography==47.0.0"]
 
 [tool.briefcase.app.leonida.iOS]
 requires = ["toga-iOS>=0.5,<0.6"]

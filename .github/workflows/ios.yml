@@ -38,6 +38,14 @@ jobs:
           python-version: '3.13'
       - name: Build unsigned iPhone package
         run: bash mobile/cloud-build.sh
+      - name: Upload build logs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: Leonida-build-logs
+          path: mobile/logs/
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Upload unsigned IPA
         uses: actions/upload-artifact@v4
         with:
