@@ -1,14 +1,17 @@
 name: Build Leonida iPhone IPA
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/ios.yml']
 permissions:
   contents: read
 concurrency:
-  group: leonida-ios-build
+  group: leonida-ios-build-26
   cancel-in-progress: false
 jobs:
   build:
-    runs-on: macos-15
+    runs-on: macos-26
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
