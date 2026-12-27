@@ -101,6 +101,118 @@ CATALOGS = {
                      "sources": SRC_GUNS},
 }
 
+# ---------- Clothing, shoes, souvenirs, thrift ----------
+SRC_AT = {"url": "https://allthings.how/gta-6-clothing-store-locations-slinger-nola-tequesta/", "note": "Item prices at Slinger, Nola, Drip Drops, Alpha Sports, This / That, MID, Ferruccio Tucci, Eris, Urban Legendz, Key Lento Kahuna and Hamlet Thrift"}
+SRC_RB = {"url": "https://rankedboost.com/gta/clothes/", "note": "Item counts and price ranges per store"}
+SRC_TAB = {"url": "https://thetab.com/2026/11/25/every-single-clothes-store-and-beauty-salon-in-gta-6-and-what-they-actually-sell", "note": "What each store sells"}
+SRC_SHOES = {"url": "https://allthings.how/gta-6-where-to-buy-shoes/", "note": "Shoe price ranges by store"}
+SRC_WHS = {"url": "https://allthings.how/gta-6-whs-we-have-shoes-lucia-prices/", "note": "WHS Little Cuba stock for Lucia"}
+SRC_DEX = {"url": "https://www.dexerto.com/wikis/gta-6/clothing/tag/store-podium-sports/", "note": "Podium Sports shoes and prices"}
+SRC_FR = {"url": "https://www.gamingdeputy.com/france/gta-6-baskets-retro-high-top/", "note": "Retro High Top Sneakers price"}
+SRC_EZ = {"url": "https://thegameswiki.com/gta6/wiki/jerseys", "note": "Endzone jerseys and prices"}
+SRC_EZ2 = {"url": "https://allthings.how/gta-6-endzone-clothing-store/", "note": "Endzone price range"}
+SRC_NS = {"url": "https://nerdsnack.com/gta-6-clothing-stores/", "note": "Brands, branch counts and De'luge bikinis"}
+SRC_GW = {"url": "https://thegameswiki.com/gta6/wiki/callus", "note": "Callus and Endzone shoe stock"}
+SRC_TN = {"url": "https://www.dexerto.com/wikis/gta-6/clothing/shoes/classic-tennis-shoes/", "note": "Classic Tennis Shoes prices"}
+
+CLOTH_NOTES = [
+    "Every branch of a brand stocks mostly the same rack. Bigger branches can carry more.",
+    "Jason and Lucia each have their own racks, and you can switch between them in the store menu.",
+    "Many items come in several colors. A price range covers the colors.",
+    "GTA+ members get 10% off at some stores. The menu then shows the member price, with the full price struck through.",
+]
+PARTIAL = "Partial list: these are the items guides have priced so far."
+
+def cloth(title, summary, items, sources, extra_notes=(), count=None, price_range=None, partial=True):
+    c = {"title": title, "summary": summary, "sections": [{"name": "Items Seen", "items": items}] if items else [],
+         "notes": list(extra_notes) + CLOTH_NOTES, "sources": sources, "partial": partial}
+    if count: c["count"] = count
+    if price_range: c["range"] = price_range
+    return c
+
+R = lambda lo, hi: f"${lo:,} to ${hi:,}"
+CATALOGS.update({
+    "cl-slinger": cloth("Slinger", "Denim specialist with everyday clothes, footwear and accessories.", [
+        P("Sweatshirts", 75), P("Tank Tops", 45), P("T-Shirts", note="$50 to $60, such as the Confetti Crew Neck"), P("Baseball Caps", 40),
+        P("Straight Jeans", 115), P("Regular Fit Jeans", 148), P("Basic Cross Trainers", note="$85 to $115"), P("Denim Jackets", 150),
+        P("Denim Shirts", 70), P("Slinger Apparel Outfit", 320)], [SRC_AT, SRC_TAB], ["Prices seen on Jason's rack."]),
+    "cl-nola": cloth("Nola", "Fashion retailer selling vibrant clubwear, footwear and accessories.", [
+        P("Base Layer Ringer Tank", 63), P("Single Breasted Blazer", note="$512 to $649. The cream and brown pinstripe costs the most"),
+        P("Horsebit Loafers", 791), P("Classic Analog Watch", 755), P("Triple Chronograph Watch", note="$1,043 in platinum, up to $1,889 in gold chainlink. Paid from your bank account"),
+        P("Jason's Shoes", note="$359 to $791: sneakers, sandals and loafers")], [SRC_AT, SRC_RB, SRC_SHOES], count=16, price_range=R(40, 1889)),
+    "cl-ferruccio": cloth("Ferruccio Tucci", "The high-end label: suits, dresses, shoes and luxury accessories.", [
+        P("Dresses", note="$1,350 to $2,825"), P("Ankle Strap Stilettos", note="$925 to $1,695"), P("Court Shoes", note="$1,310 to $1,950"),
+        P("Balcony Bras", 220), P("Sunglasses", note="$420 to $575"), P("XL Curved Square Shades", 510), P("Eraso Analog Watches", 1450)], [SRC_AT, SRC_TAB],
+        ["Prices seen at the Capri branch. Expensive items are paid from your BuckMe bank account."]),
+    "cl-thisthat": cloth("This / That", "Boutique selling casual clothes, footwear and accessories for all occasions.", [
+        P("This / That Apparel Outfit", 420, "Jason: long sleeve shirt and linen pants")], [SRC_AT, SRC_TAB]),
+    "cl-mid": cloth("MID", "Casual everyday clothes, footwear and accessories, like checkered skirts and slip-ons.", [
+        P("Canvas High Tops", 49, "Brown & Green Tiger Camo"), P("Meteorite Bar", 1, "From the candy shelf")], [SRC_AT, SRC_TAB, SRC_NS]),
+    "cl-alpha": cloth("Alpha Sports", "Sportswear for workouts and everyday wear.", [
+        P("Romper & Heat Hoodie Outfit", 360, "Lucia"), P("OnGuard Fleece Sweatshirt", 50, "Baby Blue, Almond or Muted Sage")], [SRC_AT]),
+    "cl-endzone": cloth("Endzone", "Retail chain specializing in jerseys, with team apparel, footwear and accessories.", [
+        P("Jerseys", note="$42 to $415. 24 jerseys in 31 designs"), P("Wrath Football and Corkers Baseball Outfits", 415),
+        P("Topolski 15 Jersey", 130), P("San Fierro Disruptors Jacket", 179), P("Classic Tennis Shoes", note="$70 to $85 in plain white or black"),
+        P("Eris Rise Low", 120, "Also at Suburban"), P("Lucia's Sneakers", note="$120 to $190, 7 designs at Ocean Beach")],
+        [SRC_EZ, SRC_EZ2, SRC_GW], ["The Downtown branch has almost every jersey. The Ocean Beach branch carries fewer.",
+                                     "Endzone also sells Eris pieces the Eris store doesn't: the Basketball Jersey, Cross Trainers, Rise Low and Rook 5 High."],
+        price_range=R(35, 207)),
+    "cl-eris": cloth("Eris", "Branded sportswear and sneakers, in a multi-level store at Sahara Arena.", [
+        P("Rook 1 High Customs", 280), P("Rook 1 High Origins", 195), P("Strife 90 Customs", 335), P("Basics Dipped Leggings", 50),
+        P("Elite Windbreaker", note="Lucia. $190 in black ripstop, $240 in gray camo ripstop"),
+        P("Eris Elite Gear Outfit", 340, "Jason: windbreaker jacket and shorts"), P("Eris Fitness Gear Outfit", 465, "Jason: top, shorts and leggings")], [SRC_AT, SRC_TAB]),
+    "cl-suburban": cloth("Suburban", "Streetwear, including masks, pants, jeans and eyewear.", [
+        P("Adorn Bandana", 75), P("Classic Aviators", 599), P("Eris Rise Low", 120, "Also at Endzone")], [SRC_RB, SRC_TAB, SRC_GW], count=41, price_range=R(75, 599)),
+    "cl-urban": cloth("Urban Legendz", "Streetwear and accessories in Crosstown.", [P("Crosstown Cap", 47, "Olive Camo")], [SRC_AT]),
+    "cl-drip": cloth("Drip Drops", "Streetwear tees and hoodies in La Perle.", [
+        P("High Tops T-Shirt", 145), P("Brase T-Shirt", 135), P("Mascot T-Shirt", 140), P("Pullover Hoodie", 152)], [SRC_AT]),
+    "cl-stock305": cloth("Stock 305", "Skate store selling contemporary streetwear, footwear and accessories. Every piece is exclusive to it.", [],
+        [SRC_RB, SRC_TAB], ["Only open with the Ultimate Edition.", "Sells tops, sweatshirts, jackets, pants, dresses, sneakers, heels, eyewear, caps, jewelry and masks."],
+        count=38, price_range=R(65, 840)),
+    "cl-deluge": cloth("De'luge Swimwear", "High-end store selling swimwear and casual wear.", [
+        P("Bikinis", note="$100 to $200, upstairs on the right wall")], [SRC_NS, SRC_TAB]),
+    "cl-souvenir": cloth("Souvenir Shop", "Souvenir store selling summer wear and accessories: tees, tanks, caps and sunglasses.", [],
+        [SRC_TAB, SRC_AT], ["Souvenir shops share a similar mix. See Key Lento Kahuna and Billie's Gift Shop for prices seen so far."], price_range=R(18, 41)),
+    "cl-kahuna": cloth("Key Lento Kahuna", "Waterside souvenir store selling accessories and summer wear.", [
+        P("Sports Wrap Shades", 21), P("VC Graphic Cap", 39), P("VC Stylized Cap", 41)], [SRC_AT]),
+    "cl-billies": cloth("Billie's Gift Shop", "Roadside souvenir store selling summer wear and accessories.", [
+        P("Vice City Graphic Tank", 39), P("T-Shirt", 35)], [SRC_RB, SRC_TAB]),
+    "cl-hamletthrift": cloth("Hamlet Thrift", "Vintage store with cheap clothes, footwear and accessories.", [
+        P("Takio Digital Watch", note="$27 to $39"), P("T-Shirts", note="$9 to $17"), P("Pre-Owned Straight Jeans", note="$14 to $23"),
+        P("Distressed Denim Shirt", 23), P("Sneakers", note="$23 to $41")], [SRC_AT, SRC_TAB]),
+    "cl-froogal": cloth("Dr Froogal", "Vintage clothing, footwear and accessories at bargain prices.", [
+        P("Fudo Baseball Cap", 32), P("Vintage Denim Jacket", 58)], [SRC_RB, SRC_TAB], count=8, price_range=R(32, 89)),
+    "cl-bargain": cloth("Bargain World", "Vintage store with cheap clothes, footwear and accessories.", [
+        P("Pre-Loved T-Shirt", 14, "Lucia"), P("Holey Sweatshirt", 14, "Jason"), P("Low Tops", 14, "Jason"), P("Satin Slip Dress", 22, "Lucia"),
+        P("Skull Patches Jacket", 35, "Lucia"), P("Hockey Masks", note="Wings of Flame and Metallic Stars")], [SRC_RB, SRC_SHOES, SRC_TAB], count=7, price_range=R(14, 35)),
+    "cl-thrift": cloth("Thrift Store", "Thrift and vintage clothing, footwear and accessories at bargain prices.", [], [SRC_TAB]),
+    "sh-podium": cloth("Podium Sports", "Sneakers and accessories.", [
+        P("Classic Low Tops", note="$32 to $130, 14 colors"), P("Classic High Tops", note="$145 to $180"), P("Retro High Top Sneakers", 145, "6 colors"),
+        P("Center Seam Sneakers", 230), P("Cushioned Runners", 230), P("Heat Cushioned Runners"), P("Eris Rook 5 High")], [SRC_DEX, SRC_FR, SRC_TAB],
+        ["The Ocean Beach branch at Sixth & Harper carries the full range."], price_range=R(32, 230)),
+    "sh-whs": cloth("WHS (We Have Shoes)", "Discount sneakers, boots and sandals.", [
+        P("High Tops", 23, "Lucia, the cheapest pair"), P("Mesh & Rubber Sneakers", 32), P("Espadrilles", 35), P("Ankle Cushion Logger Boots", 95)],
+        [SRC_WHS, SRC_RB, SRC_SHOES], ["Lucia has 38 pairs here, from $23 to $95, across five racks and three tables."], price_range=R(23, 95)),
+    "sh-callus": cloth("Callus", "The pricey shoe chain: dress shoes, boots, heels and high tops.", [
+        P("Jason's High Tops and Dress Shoes", note="$508 to $738"), P("Classic Tennis Shoes", note="$365 in black leather and white, $725 in black gator and white"),
+        P("Lucia's Heels, Boots and High Tops")], [SRC_SHOES, SRC_GW, SRC_TN], ["Callus and WHS have the widest choice of shoes."]),
+    "sh-flipflop": cloth("Flip Flop House", "Low-end sandals, trainers and accessories.", [], [SRC_TAB]),
+    "gun-clothes-phils": cloth("Clothes at Phil's", "Phil's also sells army-style clothing.", [P("Army Cap", 17), P("Cuffed Utility Cargos", 52)],
+        [SRC_RB], ["Also sells masks, T-shirts and shorts."], count=30, price_range=R(17, 52)),
+    "gun-clothes-ironoak": cloth("Clothes at Iron & Oak", "Iron & Oak also sells tactical clothing.", [P("Bandana", 23), P("Tactical Cargos", 60), P("Lightweight Tactical Boots", 180)],
+        [SRC_RB], count=20, price_range=R(23, 180)),
+    "gun-clothes-quickscope": cloth("Clothes at Quickscope", "Quickscope also sells casual clothing.", [P("Scoop Neck Tank", 16), P("Quickscope Cap", 29)],
+        [SRC_RB], ["Also sells T-shirts and shorts."], count=23, price_range=R(16, 29)),
+})
+
+BRAND = [("Slinger", "cl-slinger"), ("Nola", "cl-nola"), ("Ferruccio Tucci", "cl-ferruccio"), ("This / That", "cl-thisthat"), ("Mid", "cl-mid"),
+         ("Alpha Sports", "cl-alpha"), ("Endzone", "cl-endzone"), ("Eris", "cl-eris"), ("Suburban", "cl-suburban"), ("Urban Legendz", "cl-urban"),
+         ("Drip Drops", "cl-drip"), ("Stock 305", "cl-stock305"), ("De’luge", "cl-deluge"), ("Key Lento Kahuna", "cl-kahuna"),
+         ("Billie’s", "cl-billies"), ("Hamlet Thrift", "cl-hamletthrift"), ("Dr Froogal", "cl-froogal"), ("Bargain World", "cl-bargain"),
+         ("Aline’s Thrift", "cl-thrift"), ("Nifty Threads", "cl-thrift"),
+         ("Podium Sports", "sh-podium"), ("WHS", "sh-whs"), ("Callus", "sh-callus"), ("Flip Flop House", "sh-flipflop")]
+GUN_CLOTHES = {"ammu-nation-001": "gun-clothes-phils", "ammu-nation-004": "gun-clothes-ironoak", "ammu-nation-017": "gun-clothes-quickscope"}
+
 AMMU = {  # pin id: (catalog, exclusives)
     "ammu-nation-001": ("ammu-expanded", ["Honky Tonk Mustang .357", "Star Spangled 556"]),
     "ammu-nation-002": ("ammu-standard", ["Basher Gorse 425"]),
@@ -128,17 +240,47 @@ AMMU = {  # pin id: (catalog, exclusives)
     "ammu-nation-025": ("ammu-hunting", ["Firebreak SM-69"]),
 }
 
-def stores():
+def stores(pins):
     out = {}
     for pin, (cat, ex) in AMMU.items():
         rows = [P(e) if isinstance(e, str) else P(e[0], e[1]) for e in ex]
         out[pin] = {"catalogs": [cat], "exclusives": rows,
                     "exclusives_note": "Store exclusives are one-off versions that can't be modified, priced above the standard gun." if rows else "No store exclusive here."}
+        if pin in GUN_CLOTHES:
+            out[pin]["catalogs"].append(GUN_CLOTHES[pin])
+    unmatched = []
+    for x in pins:
+        if x["u"] not in ("Clothes Shops", "Shoe Shops"):
+            continue
+        name = x["n"].replace("'", "’")
+        cat = next((c for b, c in BRAND if name.startswith(b) or name.startswith(b.replace("’", "'"))), None)
+        if not cat and "Style: Souvenir" in x.get("d", "") or not cat and x["u"] == "Clothes Shops":
+            cat = "cl-souvenir" if "Thrift" not in x.get("d", "") else "cl-thrift"
+            unmatched.append(x["n"])
+        out[x["i"]] = {"catalogs": [cat]}
+    print("souvenir/thrift by default:", len(unmatched))
     return out
 
+import re
+RANGE = re.compile(r"^(\$[\d,]+) (?:to|up to) (\$[\d,]+)[,.]?\s*(.*)$")
+def tidy(item):
+    m = item.get("price") is None and item.get("note") and RANGE.match(item["note"])
+    if m:
+        item["price"] = f"{m.group(1)}–{m.group(2)}"
+        rest = m.group(3).strip()
+        if rest:
+            item["note"] = rest[0].upper() + rest[1:]
+        else:
+            item.pop("note")
+    return item
+
 def main():
-    pins = {p["i"] for p in json.loads((ROOT / "app/data/pins.json").read_text())}
-    data = {"updated": "2026-12-27", "catalogs": CATALOGS, "stores": stores()}
+    allpins = json.loads((ROOT / "app/data/pins.json").read_text())
+    pins = {p["i"] for p in allpins}
+    data = {"updated": "2026-12-27", "catalogs": CATALOGS, "stores": stores(allpins)}
+    for c in CATALOGS.values():
+        for sec in c["sections"]:
+            sec["items"] = [tidy(dict(i)) for i in sec["items"]]
     missing = [k for k in data["stores"] if k not in pins]
     assert not missing, missing
     assert all(c in CATALOGS for s in data["stores"].values() for c in s["catalogs"])
