@@ -262,7 +262,7 @@ def stores(pins):
     return out
 
 import re
-RANGE = re.compile(r"^(\$[\d,]+) (?:to|up to) (\$[\d,]+)[,.]?\s*(.*)$")
+RANGE = re.compile(r"^(\$[\d,]*\d) (?:to|up to) (\$[\d,]*\d)[,.]?\s*(.*)$")
 def tidy(item):
     m = item.get("price") is None and item.get("note") and RANGE.match(item["note"])
     if m:
