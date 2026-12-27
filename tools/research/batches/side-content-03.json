@@ -1,0 +1,503 @@
+[
+ {
+  "id": "easter-egg-176",
+  "name": "Big Ball in a Tree (Giant Zorb Ball)",
+  "summary": "A giant reflective ball is trapped by trees downstream from Dawson Dam; push it loose and watch it roll or float.",
+  "where": "Kalaga River in Mount Kalaga National Park, downstream of Dawson Dam, near the bank past the second bridge.",
+  "steps": [
+   "Follow the river downstream from the reservoir.",
+   "Locate the large ball trapped by trees.",
+   "Bump it to free it; follow it as it rolls down the riverbed."
+  ],
+  "reward": "No dedicated reward established.",
+  "tips": "A truck bed can carry it but the ball slides off easily. Do not treat an incidental workout notification as a unique reward.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=n5Rpvbekm1k&t=20s",
+    "note": "Creator description timestamp: discovery"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=M1TPTuxcmuQ&t=40s",
+    "note": "Dynasty chapter for ball discovery"
+   },
+   {
+    "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-a-bola-zorb-gigante/",
+    "note": "Dec 23 location and testing"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Existing pin is south of Dam Controls in local V2.5 and has matching ball description. No new pin."
+ },
+ {
+  "id": "easter-egg-147",
+  "name": "Sex Robots (Shipping Container) / Robot Graveyard",
+  "summary": "Moving a container at Schlott Construction reveals a hidden patch of discarded humanoid robots.",
+  "where": "Schlott Construction riverbank site in Buckskin Swamp, West Vice-Dale County; north of the Pay 'n' Spray, near the construction stunt jump.",
+  "needs": "Site construction vehicle.",
+  "steps": [
+   "Find the orange container covering the depression.",
+   "Use a nearby bulldozer or suitable construction vehicle to shift it.",
+   "Examine the ground underneath."
+  ],
+  "reward": "No established reward.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=Wd2QjA6kDBo",
+    "note": "Dec 24 video description; footage timestamp unverified"
+   },
+   {
+    "url": "https://gtajim.com/locations/place/easter-egg-147/",
+    "note": "Same pin ID, bulldozer and robot props"
+   },
+   {
+    "url": "https://vicecity.fyi/gta-6-secrets-easter-eggs/robot-graveyard-under-the-container",
+    "note": "Dec 25 cross-source location and vehicle guidance"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Same location and container mechanic as the existing entry; do not add a separate robot graveyard."
+ },
+ {
+  "id": "easter-egg-186",
+  "name": "Gunther Griffin Paper Company",
+  "summary": "The paper company's sign is a likely homage to The Office, with a small optional rooftop cash find.",
+  "where": "Southern Crosstown, near the bridge; yellow phone booth on the roof.",
+  "reward": "Approximately $160 in Chapter 1 in one report; later amounts unknown.",
+  "tips": "No accessible interior reported. Roof access route still needs verification.",
+  "sources": [
+   {
+    "url": "https://criticalhits.com.br/games/gta-6-esconde-referencia-a-the-office-em-vice-city/",
+    "note": "Dec 23 location, sign and cash"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/4-new-gta-6-secrets-consume-signs-the-office-jason-army-past-and-the-zorb-ball",
+    "note": "Derivative report; not an independent second source"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Existing reference confirmed as matching; add rooftop hint cautiously; exact route and payout unverified."
+ },
+ {
+  "id": "easter-egg-259",
+  "name": "The Wizards Ruin Arcade Machine",
+  "summary": "An inactive fantasy arcade cabinet sits on the ocean floor near the sunken kraken off Gloriana Key.",
+  "where": "Southeast of Gloriana Key, southwest of the underwater kraken; descend by the reported green buoy.",
+  "needs": "Scuba gear and preferably a boat.",
+  "steps": [
+   "Anchor near the green buoy in the area.",
+   "Dive to the seabed.",
+   "Follow the slope downhill near the kraken until the cabinet is visible."
+  ],
+  "reward": "None reported; cabinet is not playable.",
+  "sources": [
+   {
+    "url": "https://criticalhits.com.br/games/gta-6-esconde-maquina-de-wizards-ruin-no-fundo-do-mar/",
+    "note": "Dec 21 guide with location and approach"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/gta-6-sunken-arcade-machine-and-selkie-hole-cave-where-they-are-and-whats-inside",
+    "note": "Derivative; same source chain"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Existing cabinet name and area match. Do not replace pin coordinates from a text-only direction."
+ },
+ {
+  "id": "hidden-package-076",
+  "name": "Bird Nest on the Mast (literal Easter egg)",
+  "summary": "Climb the Bluegrass antenna mast to find a painted Easter egg in a nest near its summit.",
+  "where": "Red-and-white Bluegrass Antenna Mast between Bluegrass and Hamlet, north of Hamlet.",
+  "steps": [
+   "Climb the tower from the base.",
+   "Find the nest close to the summit and pick up an egg.",
+   "Throw the egg if you want to see the interaction."
+  ],
+  "reward": "Visual interaction only; a separate parachute/base-jump activity is nearby.",
+  "tips": "Save beforehand; the climb is long.",
+  "sources": [
+   {
+    "url": "https://neonatlasguide.com/gameplay/gta-6-easter-eggs/",
+    "note": "Dec 25 update identifies mast, nest and interaction"
+   },
+   {
+    "url": "https://gta6smash.com/guides/gta-6-easter-eggs-secrets-map/",
+    "note": "Dec 26 guide identifies Bluegrass Antenna Mast"
+   },
+   {
+    "url": "https://www.reddit.com/r/GTA6/comments/1ygf5wm/have_you_guys_found_any_less_obvious_easter_eggs/",
+    "note": "Community observation identifies tallest tower at Hamlet"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Same mast as existing Bluegrass entry; not another radio-tower pin."
+ },
+ {
+  "id": "easter-egg-049",
+  "name": "Old Goliath Tree Carving",
+  "summary": "Carve the couple's initials on Old Goliath to improve their relationship.",
+  "where": "Northwest Ambrosia, Magnolia Road and Sycamore Avenue near Biff's Gun Supply.",
+  "who": "Jason and Lucia together",
+  "needs": "Knife in inventory.",
+  "steps": [
+   "Approach the tree with both protagonists present.",
+   "Inspect the existing initials with L2/LT.",
+   "Circle the trunk until Carve appears and use the interaction."
+  ],
+  "reward": "Relationship boost.",
+  "tips": "Scan the tree separately with WAiNK. Some guides report the carving bonus is one-use; avoid spending it with an already-full relationship meter.",
+  "sources": [
+   {
+    "url": "https://www.noobfeed.com/articles/gta-6-old-goliath-tree-easter-egg",
+    "note": "Dec 6 guide confirms route and requirements"
+   },
+   {
+    "url": "https://holdtoreset.com/how-to-find-old-goliath-and-carve-your-initials-in-gta-6/",
+    "note": "Independent corroborating guide"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/5-new-gta-6-easter-eggs-ghost-cat-couples-tree-and-liberty-city-ship",
+    "note": "Cross-source roundup"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Repeatability not definitively confirmed. Existing card omitted both-character requirement."
+ },
+ {
+  "id": "hidden-package-129",
+  "name": "Fountain of Youth",
+  "summary": "Drink at a small Capri fountain for a temporary refill to Health, Stamina and Focus.",
+  "where": "Gazebo in southern Capri near Woodhatch gun store, opposite a hospital; look for fountain plaque.",
+  "when": "Reported available after prologue in Chapter 1.",
+  "steps": [
+   "Find the fountain beneath the gazebo.",
+   "Approach the metal spout and use Drink."
+  ],
+  "reward": "Temporary stat refill, not a permanent increase.",
+  "tips": "Reported cooldown of several in-game days; exact duration unknown.",
+  "sources": [
+   {
+    "url": "https://www.gtaboom.com/where-to-find-the-fountain-of-youth-in-gta-6-0ccc",
+    "note": "Location/trigger guide"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/5-new-gta-6-easter-eggs-ghost-cat-couples-tree-and-liberty-city-ship",
+    "note": "Corroborates temporary effect; cites GTA BOOM and The Click"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Do not list among the permanent stat boosts."
+ },
+ {
+  "id": "meditation-001",
+  "name": "Swamp Meditation — Jason's army flashbacks",
+  "summary": "Meditate on the Buckskin Swamp pier as Jason to hear two snippets from his military past and receive a Focus buff.",
+  "where": "Timber dock beside the lookout tower in Buckskin Swamp.",
+  "who": "Jason for the army dialogue; both characters have separate meditation checkboxes.",
+  "steps": [
+   "Select Jason and reach the pier.",
+   "Start Meditate and follow the prompts until the voices finish."
+  ],
+  "reward": "Focus buff and meditation progress.",
+  "what_it_is": "Optional character lore; the dialogue does not establish Jason's military unit.",
+  "sources": [
+   {
+    "url": "https://www.gtaboom.com/gta-6s-swamp-meditation-shows-jasons-army-past-through-two-flashbacks-39ee",
+    "note": "Dec 24 firsthand report with screenshots"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/4-new-gta-6-secrets-consume-signs-the-office-jason-army-past-and-the-zorb-ball",
+    "note": "Secondary account; confirms this is an existing spot"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "New lore for existing activity, not a separate map pin."
+ },
+ {
+  "id": "collectible-card-017",
+  "name": "Nine1Nine Card: Chrissie (Purple) — Stranger Things cave",
+  "summary": "A narrow crack near the Manifest Canyon railway tunnel hides a campsite, a Chrissie card and glowing rock.",
+  "where": "Manifest Canyon, Kelly County northeast of Port Gellhorn; narrow rock opening near railway tunnel, below canyon rim.",
+  "steps": [
+   "Find the railway tunnel and search adjacent hillside for the narrow gap.",
+   "Enter the passage and approach the abandoned campsite.",
+   "Collect the purple Chrissie card; inspect the bike, wall marks and glowing crack."
+  ],
+  "reward": "Purple Chrissie collectible card; mushrooms also reported.",
+  "what_it_is": "Possible reference to Max's hideout in Stranger Things.",
+  "sources": [
+   {
+    "url": "https://www.dexerto.com/wikis/gta-6/easter-eggs/stranger-things-easter-egg/",
+    "note": "Dec 17 location and card"
+   },
+   {
+    "url": "https://heistatlas.com/en/database/secrets/stranger-things-cave/",
+    "note": "Dec 26 corroborating description and card"
+   },
+   {
+    "url": "https://www.gtavl.com/news/gta-6-stranger-things-cave/",
+    "note": "Dec 25 account based on IGN Brazil"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Existing card and area exactly match. Add Easter Egg tag/cross-link rather than duplicate location; no verified way to open glowing wall."
+ },
+ {
+  "id": "phone-store-002",
+  "name": "Game Horde — parody game boxes",
+  "summary": "Look at Game Horde's shelves for fictional boxes spoofing Dark Souls II and The Last of Us.",
+  "where": "Electronics store on east side of Port Gellhorn near the highway.",
+  "steps": [
+   "Enter the store, turn right and look at the second shelf from the bottom.",
+   "Use camera zoom to inspect the game packaging."
+  ],
+  "what_it_is": "Glory Souls 2 and We Came Together are parody game titles.",
+  "reward": "None reported.",
+  "sources": [
+   {
+    "url": "https://criticalhits.com.br/games/gta-6-esconde-referencias-a-dark-souls-2-e-the-last-of-us/",
+    "note": "Original article"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/gta-6-easter-eggs-ambrosias-rival-campaign-houses-and-game-hordes-fake-games",
+    "note": "Secondary source; same chain"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Not the same prop as easter-egg-219, poster in La Perle. Add reference to existing store."
+ },
+ {
+  "id": "ev-mermaid-influencer",
+  "name": "Mermaid Influencer (Merman Livestream)",
+  "summary": "Meet a man filming himself in a mermaid tail on a small island west of Key Lento.",
+  "where": "Island group west of Key Lento, south of Cottonmouth Lake; beach with camera/tripod.",
+  "when": "Random encounter; tested during daytime.",
+  "who": "Jason demonstrated; Lucia unverified.",
+  "needs": "Boat or jet ski.",
+  "steps": [
+   "Reach the island beach.",
+   "Approach the livestreaming merman and talk to him.",
+   "If prompted, splash water on the tail."
+  ],
+  "reward": "A small Focus buff is reported, but permanence is unconfirmed.",
+  "tips": "Antagonizing him can disrupt the encounter.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=CwwjBJg-YXE&t=51s",
+    "note": "Dynasty description chapter for location"
+   },
+   {
+    "url": "https://vicelegend.com/en/entry/merman-insel-key-lento",
+    "note": "Dec 4 location/interaction"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/8-quick-gta-6-easter-eggs-spongebob-pineapple-the-merman-and-sam-houser",
+    "note": "TGG-source account reports Focus buff"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Existing random-event name uses Mermaid, not Merman. Reward discrepancy: existing 'none' versus small buff; not counted as permanent."
+ },
+ {
+  "id": "fe-usa-flag-fireworks",
+  "name": "USA Flag Fireworks",
+  "summary": "Bring a mountain climber's flag to Mount Kalaga's summit to trigger a short fireworks display.",
+  "where": "Hiking trails of Mount Kalaga; summit interaction near the eagle lookout.",
+  "when": "Random flag carrier; display can be seen at night.",
+  "steps": [
+   "Explore the mountain trails until a flag-bearing climber appears.",
+   "Obtain the flag and carry it to the summit interaction.",
+   "Place it at the marked spot and watch the display."
+  ],
+  "reward": "Visual fireworks; nearby parachute challenge is a separate activity.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=gjGD2mRzNWc&t=63s",
+    "note": "Dynasty description chapter: flag"
+   },
+   {
+    "url": "https://www.youtube.com/watch?v=gjGD2mRzNWc&t=92s",
+    "note": "Same video chapter: summit trigger"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "One video source chain; cross-link existing fe-usa-flag-runner and fe-man-with-the-usa-flag, no merging."
+ },
+ {
+  "id": "ride-coil-raiden",
+  "name": "Coil Raiden — autonomous security Easter egg",
+  "summary": "A reported Raiden theft triggers its autonomous security system; steering locks and it drives toward police.",
+  "where": "One documented spawn in a Harmony Drive driveway in Belville, beside an SUV.",
+  "when": "Chapter 3 or later once the Key Cloner is unlocked.",
+  "needs": "In-game Key Cloner.",
+  "steps": [
+   "Save progress beforehand.",
+   "Interact with the test car in-game and drive until its security dialogue triggers.",
+   "Follow the Break Window prompt to escape if the scene activates."
+  ],
+  "reward": "No reward reported.",
+  "sources": [
+   {
+    "url": "https://www.gtaboom.com/can-you-drive-the-tesla-in-gta-6-what-happens-when-you-steal-a-coil-raiden-532d",
+    "note": "Dec 23 firsthand single-car test"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/the-tesla-in-gta-6-the-coil-raiden-that-drives-you-to-the-police",
+    "note": "Summarizes original test; not independent"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Existing model listed with no mechanic. Do not assert every Raiden behaves this way or add map pin without confirmed spawn coordinates."
+ },
+ {
+  "id": "cur-christmas-house",
+  "name": "Christmas House",
+  "summary": "This decorated Key Lento house has three independent collection checks: house, festive boat and festive poodle.",
+  "where": "Sunset Drive on Key Lento's north shore, beyond Badger R&D Tower from Jason's house.",
+  "steps": [
+   "Scan the decorated house with WAiNK.",
+   "Scan the Rudolph Tao boat separately.",
+   "Study the Festive Poodle when present."
+  ],
+  "reward": "Curiosity, standout vehicle and animal collection progress; not a shared unlock.",
+  "sources": [
+   {
+    "url": "https://neonatlasguide.com/gameplay/gta-6-easter-eggs/",
+    "note": "Dec 25 guide gives collection checks"
+   },
+   {
+    "url": "https://khelnow.com/gaming/gta-6-christmas-house-location-collectibles-202612",
+    "note": "Dec 26 location report"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Existing cur-christmas-house plus hunting-076 and fe-festive-poodle; check boat existing record separately."
+ },
+ {
+  "id": "ev-killer-clown",
+  "name": "Killer Clown — Haymarket elevator",
+  "summary": "Take the balloon-filled Haymarket elevator late at night to encounter a clown jump scare.",
+  "where": "Haymarket Building, Portside Lane in western Ocean Beach, Vice Beach area.",
+  "when": "After midnight; retry later if the red balloon is absent.",
+  "steps": [
+   "Enter the lobby and find the two elevators.",
+   "Look for an out-of-order lift with a red balloon next to it.",
+   "Call and ride the other elevator."
+  ],
+  "reward": "Disputed: guide reports no prize; existing event lists a free-underpants coupon.",
+  "what_it_is": "Likely homage to Stephen King's IT.",
+  "sources": [
+   {
+    "url": "https://neonatlasguide.com/gameplay/gta-6-easter-eggs/",
+    "note": "Dec 25 update on time and no reward"
+   },
+   {
+    "url": "https://gta6smash.com/guides/gta-6-easter-eggs-secrets-map/",
+    "note": "Dec 26 location/balloon sequence"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Possible related but distinct clown events. Preserve coupon until in-game match and payoff tested."
+ },
+ {
+  "id": "found-explorer-s-knife",
+  "name": "Explorer's Knife — Selkie Hole cave",
+  "summary": "Follow the guide line through Selkie Hole's flooded tunnel to find a unique knife and a glowing meteorite further in.",
+  "where": "Selkie Hole, Emerald Springs, Kelly County, southwest of Ambrosia.",
+  "needs": "Scuba gear.",
+  "steps": [
+   "Collect scuba gear beside the dive entrance.",
+   "Enter the sinkhole and locate the yellow guide line underwater.",
+   "Follow it to the knife halfway through the cave, and continue if seeking the meteorite."
+  ],
+  "reward": "Explorer's Knife; separate meteorite collectible.",
+  "sources": [
+   {
+    "url": "https://criticalhits.com.br/dicas/gta-6-onde-encontrar-a-caverna-subaquatica/",
+    "note": "Original cave guide"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/gta-6-sunken-arcade-machine-and-selkie-hole-cave-where-they-are-and-whats-inside",
+    "note": "Cross-checks GTA BOOM weapon entry and separate curiosities"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Cross-link cur-selkie-hole and meteorite-021/104/147 after identifying which exact fragment is shown; no new cave pin."
+ },
+ {
+  "id": "waink-curiosity-073",
+  "name": "The Vault Poster — secret radio",
+  "summary": "Scan the nightclub poster to unlock The Vault Radio, one of the game's two hidden listening options.",
+  "where": "The Vault nightclub, NW 7th Street, Downtown Vice City, west of NINE1NINE; poster ahead at top of entry stairs.",
+  "steps": [
+   "Enter the nightclub and climb the entrance stairs.",
+   "Find the Vault poster and scan it with WAiNK."
+  ],
+  "reward": "The Vault Radio on the in-game radio menu; contributes to unique playlists.",
+  "sources": [
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+    "note": "Poster location and unlock"
+   },
+   {
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+    "note": "Confirms one poster"
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
+    "note": "Independent guide confirms unlock"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Three playlist pins 005–007 are nearby; guides say one scan unlocks this station, so don't imply three are required. Keep originals until exact physical poster positions checked."
+ },
+ {
+  "id": "group:Playlists",
+  "name": "Unique Playlists — The Sniper of La Perle and The Vault Radio",
+  "summary": "Five WAiNK poster scans unlock two listening options; four for The Sniper of La Perle and one for The Vault Radio.",
+  "where": "La Perle, Crosstown and Downtown Vice City.",
+  "steps": [
+   "At Drip Drops, scan the flyer behind the counter display (playlist-001).",
+   "At Twa Ponya Tattoo, scan the flyer on the table by the entrance (playlist-002).",
+   "At Aunt Zola's Soul Food, find the poster on the left interior wall (playlist-003).",
+   "At Jack of Hearts, enter the upstairs recording room and scan the poster on a case near the fan (playlist-004).",
+   "At The Vault, scan the poster above the entrance stairs."
+  ],
+  "when": "Jack of Hearts upstairs access reportedly requires Chapter 3; The Vault available earlier.",
+  "reward": "Two unique listening options and corresponding completion progress.",
+  "sources": [
+   {
+    "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-unique-playlists/",
+    "note": "All five places"
+   },
+   {
+    "url": "https://www.videogameschronicle.com/guide/gta-6-secret-radio-stations-unlock/",
+    "note": "Chapter 3 upstairs requirement and poster details"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-secret-radio-stations/",
+    "note": "Cross-check"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Local coordinates match four playlist IDs to the businesses. The four-plus-one guide is a group guide, not an instruction to merge/delete the seven source pins."
+ },
+ {
+  "id": "cur-fingerpost",
+  "name": "Fingerpost — GTA cities reference",
+  "summary": "A wooden signpost points toward cities from earlier GTA games; scan it as a WAiNK curiosity.",
+  "where": "Permit Keys, island north of the military base at the end of the Keys.",
+  "steps": [
+   "Find the wooden directional signs on the island.",
+   "Read the city names and scan the post with WAiNK."
+  ],
+  "reward": "Curiosity collection entry.",
+  "sources": [
+   {
+    "url": "https://gta6zero.com/en/guides/8-quick-gta-6-easter-eggs-spongebob-pineapple-the-merman-and-sam-houser",
+    "note": "TGG-source guide identifies existing Fingerpost curiosity"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "One source chain; no extra map pin."
+ }
+]

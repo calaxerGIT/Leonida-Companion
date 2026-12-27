@@ -1,0 +1,165 @@
+[
+ {
+  "id": "new",
+  "name": "CONSUME neon-sign message",
+  "summary": "Seven rooftop signs near Panos Plaza flicker in a pattern that spells CONSUME after dark.",
+  "where": "Panos Plaza, Bayside, Vice City; outdoor waterfront plaza north of the expressway, facing the roofline.",
+  "when": "After dark.",
+  "steps": [
+   "Stand in the open plaza and look up at the roof signs.",
+   "Watch the letters that briefly switch off.",
+   "Read those letters across the signs to reveal CONSUME."
+  ],
+  "reward": "No reward reported.",
+  "what_it_is": "Likely consumer-culture satire; the possible reference to They Live is not officially confirmed.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=4j9E41eED_0&t=30s",
+    "note": "xGarbett; timestamp identified by GTA Village"
+   },
+   {
+    "url": "https://criticalhits.com.br/games/gta-6-esconde-mensagem-sobre-consumismo-em-letreiros-de-vice-city/",
+    "note": "Dec 23 written account"
+   },
+   {
+    "url": "https://gtavillage.com/gta-6/guides/10033-gta-6-panos-plaza-consume-neon-signs-they-live",
+    "note": "Map landmarks and timing; cites original footage"
+   }
+  ],
+  "confidence": "high",
+  "notes": "No named match in the four Drive inventories or local V2.5 descriptions. Add new sighting only after mapping the plaza; no guessed coordinates."
+ },
+ {
+  "id": "new",
+  "name": "LIV vehicle (possible Olivia Rodrigo reference)",
+  "summary": "A parked car with a LIV AS1 plate, butterflies and purple accessories resembles a vehicle from Olivia Rodrigo's work.",
+  "where": "Wooded camp in Kelly County, reportedly the nudist community southwest of Ambrosia, southeast of Port Gellhorn; near a green shed.",
+  "when": "Reported from Chapter 2; exact availability unknown.",
+  "steps": [
+   "Visit the wooded camp near the end of its road.",
+   "Inspect parked cars for the distinctive plate and butterflies.",
+   "Look inside for the guitar and purple headphones."
+  ],
+  "what_it_is": "Possible Olivia Rodrigo tribute, not officially confirmed.",
+  "tips": "A player reports registration removes the decorative contents and changes the plate; not independently tested.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=c4XCOqCYGWw",
+    "note": "Dec 25 xGarbett gameplay description identifies the distinctive props; timestamp not verified"
+   },
+   {
+    "url": "https://www.reddit.com/r/OliviaRodrigo/comments/1y7zh4x/olivias_car_easter_egg_in_gta_6/",
+    "note": "Nov 29 original report, Dec 4 and Dec 26 independent location replies"
+   },
+   {
+    "url": "https://www.radiorock.com.br/en/news/gta-6-hidden-car-olivia-rodrigo-easter-egg",
+    "note": "Dec 26 reporting identifies Kelly County and green shed"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "No distinctive vehicle name/plate match found; compare nearby generic car-spawn pins before assigning coordinate. Model, spawn frequency, and tribute meaning unconfirmed."
+ },
+ {
+  "id": "new",
+  "name": "Ambrosia rival campaign houses",
+  "summary": "Two neighboring homes display competing local political campaigns; one red and one blue.",
+  "where": "Ambrosia, Kelly County; adjacent decorated houses. Exact street is still unidentified.",
+  "what_it_is": "Environmental political satire.",
+  "reward": "A small cash pickup is reported in the red home.",
+  "sources": [
+   {
+    "url": "https://criticalhits.com.br/games/gta-6-esconde-casas-de-campanha-rivais-em-ambrosia/",
+    "note": "Original Dec 18/20 report"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/gta-6-easter-eggs-ambrosias-rival-campaign-houses-and-game-hordes-fake-games",
+    "note": "Secondary account, same source chain"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "HOLD MAP PIN: one source chain; no exact street or independently verified footage. Do not present as confirmed. Existing inventory did not identify a matching named pair."
+ },
+ {
+  "id": "new",
+  "name": "Little Sam (possible Sam Houser cameo)",
+  "summary": "In Chapter 3, a quiet man sweeping Big Mike's floor appears to be a nod to Rockstar co-founder Sam Houser.",
+  "where": "Story mission Boobie Time; cutscene, not a free-roam pin.",
+  "when": "Chapter 3, during Boobie Time.",
+  "who": "Jason",
+  "what_it_is": "Reported developer cameo; likeness not an official cast confirmation.",
+  "reward": "None reported.",
+  "sources": [
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/it-sure-looks-like-rockstar-co-founder-sam-houser-is-hiding-in-gta-6-as-fans-find-little-sam-easter-egg-that-calls-back-to-gta-3/",
+    "note": "Nov 19 report identifies mission and cameo"
+   },
+   {
+    "url": "https://gta6zero.com/en/guides/8-quick-gta-6-easter-eggs-spongebob-pineapple-the-merman-and-sam-houser",
+    "note": "Nov 26 roundup based on TGG footage"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Non-map story-reference entry; spoiler for Chapter 3. Identity is inferred; no separate completion action.",
+  "spoiler": true
+ },
+ {
+  "id": "new",
+  "name": "CircoLoco hidden radio message",
+  "summary": "A distorted spoken message interrupts a song on CircoLoco Records Radio; its destination and purpose remain unresolved.",
+  "where": "In-game CircoLoco Records Radio, statewide; not a fixed location.",
+  "steps": [
+   "Tune to CircoLoco Records Radio.",
+   "Listen when Michael Bibi's Rhythm of the Night plays; the reported voice begins about 1:48 into the track."
+  ],
+  "reward": "No verified quest, destination or reward.",
+  "what_it_is": "An open mystery, not a solved secret mission.",
+  "sources": [
+   {
+    "url": "https://ew.com/gta-vi-hidden-radio-message-explained-12356896",
+    "note": "Dec 8 coverage of isolated voice"
+   },
+   {
+    "url": "https://www.gamesradar.com/games/grand-theft-auto/gta-6-is-a-horror-game-now-that-its-spookiest-unsolved-mystery-is-beaming-through-car-radios/",
+    "note": "Dec 8 coverage, timing"
+   },
+   {
+    "url": "https://gtaculture.com/guides/gta-6-unsolved-mysteries",
+    "note": "Dec 22 tracker; no verified solution"
+   }
+  ],
+  "confidence": "high",
+  "notes": "High confidence that a reported message exists, not that a hidden quest exists. Keep in non-map mystery tracker. Do not publish lyrical/audio transcription or proposed destinations as facts."
+ },
+ {
+  "id": "new",
+  "name": "Lee Everett gravestone (reported)",
+  "summary": "A reported headstone appears to reference Lee Everett from Telltale's The Walking Dead.",
+  "what_it_is": "Possible game-reference Easter egg.",
+  "sources": [
+   {
+    "url": "https://www.youtube.com/watch?v=9Lyyp5QPBk0",
+    "note": "xGarbett Dec 23 gameplay description; no timestamp/location verified"
+   },
+   {
+    "url": "https://happygamer.com/gta-6-lee-everett-gravestone-walking-dead-200120/",
+    "note": "Dec 23 account of a separate social report, location unverified"
+   }
+  ],
+  "confidence": "low",
+  "notes": "HOLD MAP PIN. No exact cemetery confirmed; verify visible inscription, map, alternate names against the four sheets. Do not invent where, reward or unlock."
+ },
+ {
+  "id": "new",
+  "name": "Featherstone cargo-ship clue chain (reported)",
+  "summary": "A community report connects island maps on a docked cargo ship to a marked area near a wreck in the Featherstone Islands.",
+  "where": "Reported ship in Vice City docks and existing Featherstone Islands wreck; exact clue-map ship not identified.",
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/GTAVIMystery/comments/1yhlion/the_cargo_ship_mystery_in_gta_6/",
+    "note": "Dec 10 player report; not independently corroborated"
+   }
+  ],
+  "confidence": "low",
+  "notes": "HOLD as investigative lead only; compare cur-wreck-of-the-meerwunder, magazine-073, magazine-143, cur-c0-b8-fairing and existing meteorite pins. No proven connection, solution, monster encounter or reward. Do not create duplicate wreck pin."
+ }
+]
