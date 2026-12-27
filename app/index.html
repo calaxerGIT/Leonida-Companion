@@ -273,16 +273,20 @@ function vis(){return P.filter(o=>one?o===one:mf?mf.has(o):so?!!SAVED[o.i]:on.ha
 function pins(){let n=0;const f=[];vis().forEach(o=>{if(o.k==='event')o.s.forEach((l,i)=>{f.push(feat(o,l,i));n++});else if(o.l){f.push(feat(o,o.l,0));n++}});np=n;dn();rl();const s=$('#st');s.hidden=false;s.innerHTML=one?`<span>${E(one.n)}</span><button id="cl1">Show All</button>`:mf?`<span>${num(n)} matching pins</span>`:`<span>${num(n)} pins</span>${so?'<span>Saved</span>':mc?'<span>Chapter '+ME+'</span>':''}`;const b=$('#cl1');if(b)b.onclick=()=>{one=null;pins()};if(rdy){const u=new Set(f.map(x=>x.properties.m));u.forEach(img);cancelAnimationFrame(pf);pf=requestAnimationFrame(()=>mp.getSource('pins').setData(fc(f)))}}let pf=0;
 function mark(){if(!rdy)return;const l=sel&&sel.l;mp.getSource('sel').setData(fc(l?[feat(sel.o,l,sel.si)]:[]))}
 function only(o){one=o;pins()}
-/* Detailed map: tiles stitched from in-game map screenshots, drawn under the pins. */
+/* Detailed map: vector shapes traced from stitched in-game map screenshots, drawn under the pins. */
 const DPAL={sea:{'background-color':'#2b86a4'},shallow:{'fill-color':'#5fb6d0'},land:{'fill-color':'#6a9a7c'},park:{'fill-color':'#7aa98f'},urban:{'fill-color':'#b3b9c1'},sand:{'fill-color':'#dacda3'},paved:{'fill-color':'#a9b0b8'},bld:{'fill-color':'#8099b6'},coast:{'line-color':'#5fb6d0','line-opacity':.6},rail:{'line-color':'#8f969e'},rc0:{'line-color':'#8e97a3'},rc1:{'line-color':'#8e97a3'},rc2:{'line-color':'#8e97a3'},rc3:{'line-color':'#8e97a3'},rd0:{'line-color':'#e4e7ee'},rd1:{'line-color':'#e9ecf1'},rd2:{'line-color':'#f1f3f6'},rd3:{'line-color':'#e4d6b0'},cluster:{'circle-color':'#2a5f73','circle-stroke-color':'#ffffff'}};
 let dIds=[],dOn=true;
 function dPref(){try{const v=localStorage.getItem('lc-detail');return v===null?true:v==='1'}catch(e){return true}}
 function dSave(v){try{localStorage.setItem('lc-detail',v?'1':'0')}catch(e){}}
 function dPaint(on){if(on){for(const id in DPAL){if(!mp.getLayer(id))continue;for(const k in DPAL[id])try{mp.setPaintProperty(id,k,DPAL[id][k])}catch(e){}}const c=DPAL.sea['background-color'];['map','ms'].forEach(i=>{const e=document.getElementById(i);if(e)e.style.backgroundColor=c})}else if(window.LeonidaMapTheme){try{LeonidaMapTheme.apply(mp)}catch(e){}}}
 function dShow(on){dOn=on;dIds.forEach(id=>mp.getLayer(id)&&mp.setLayoutProperty(id,'visibility',on?'visible':'none'));dPaint(on);const b=document.getElementById('zd');if(b){b.setAttribute('aria-pressed',on?'true':'false');b.setAttribute('aria-label',on?'Switch to the classic map':'Switch to the detailed map');b.title=on?'Detailed map':'Classic map'}}
-function detailInit(){fetch('data/detail/index.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{const before=mp.getLayer('cluster')?'cluster':undefined,nz=d.native_zoom||5,cut=Math.max(1,nz-2.4),rp={'raster-fade-duration':0,'raster-resampling':'linear'};
-mp.addSource('dt-ov',{type:'image',url:'data/detail/'+d.overview.file,coordinates:d.overview.coordinates});mp.addLayer({id:'dt-ov',type:'raster',source:'dt-ov',maxzoom:cut+.01,paint:rp},before);dIds.push('dt-ov');
-d.tiles.forEach((t,i)=>{const id='dt-'+i;mp.addSource(id,{type:'image',url:'data/detail/'+t.file,coordinates:t.coordinates});mp.addLayer({id,type:'raster',source:id,minzoom:cut,paint:rp},before);dIds.push(id)});
+function detailInit(){const before=mp.getLayer('cluster')?'cluster':undefined,lw=(a,b)=>['interpolate',['exponential',1.6],['zoom'],0,a,5,b,9,b*9],
+F=[['water_deep','#2687a6'],['water_mid','#45a0bd'],['water_shallow','#66b8d3'],['landD','#639777'],['landL','#75a490'],['sand','#d8cca3'],['urban','#c3c8ce'],['urban2','#b4bbc4'],['hwy','#f2deaa','#c2a46a'],['road','#f4f5f8','#9aa3ad'],['bld','#5f7ea6','#3f5b82']];
+Promise.all(F.map(f=>fetch('data/detail/v_'+f[0]+'.json').then(r=>{if(!r.ok)throw 0;return r.json()}))).then(G=>{F.forEach(([n,fill,line],k)=>{const sid='dv-'+n;mp.addSource(sid,{type:'geojson',data:G[k],tolerance:.25,buffer:32});
+if(n==='bld'){mp.addLayer({id:sid+'-sh',type:'fill',source:sid,minzoom:3,paint:{'fill-color':'#97a0ab','fill-opacity':.6,'fill-translate':[1.2,1.2],'fill-antialias':true}},before);dIds.push(sid+'-sh')}
+if(line&&n!=='bld'){mp.addLayer({id:sid+'-c',type:'line',source:sid,minzoom:n==='road'?3:0,layout:{'line-join':'round'},paint:{'line-color':line,'line-width':lw(.15,.9)}},before);dIds.push(sid+'-c')}
+mp.addLayer({id:sid,type:'fill',source:sid,paint:{'fill-color':fill,'fill-antialias':true}},before);dIds.push(sid);
+if(n==='bld'){mp.addLayer({id:sid+'-o',type:'line',source:sid,minzoom:3,paint:{'line-color':line,'line-width':lw(.2,.8)}},before);dIds.push(sid+'-o')}});
 dShow(dPref())}).catch(()=>{const b=document.getElementById('zd');if(b)b.hidden=true})}
 document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('#zd');if(!b||!dIds.length)return;dShow(!dOn);dSave(dOn)});
 
