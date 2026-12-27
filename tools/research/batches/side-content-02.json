@@ -1,0 +1,382 @@
+[
+ {
+  "id": "easter-egg-001",
+  "name": "Easter Egg: \"He Must Be Found\"",
+  "summary": "Cabin wall writing in Grassrivers tied to Skunk Ape lore, with several weapons in the area.",
+  "where": "Cabin wall in Grassrivers.",
+  "who": "Either",
+  "reward": "Several weapons reported in the surrounding area.",
+  "what_it_is": "Environmental writing referencing Leonida's Skunk Ape lore.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-002",
+  "name": "Easter Egg: Fisherwoman Swallowed by a Python",
+  "summary": "A giant python half-swallows a fisherwoman in Pelican Valley, with her last video on a phone nearby.",
+  "where": "Pelican Valley shoreline/waters.",
+  "who": "Either",
+  "what_it_is": "Wildlife/horror tableau with a playable phone video.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-003",
+  "name": "Easter Egg: Dexter's Apartment",
+  "summary": "An apartment on SW 4th St styled with props and nods to the Dexter television series.",
+  "where": "SW 4th St.",
+  "who": "Either",
+  "what_it_is": "TV reference Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-004",
+  "name": "Easter Egg: Skunk Ape Attack Video",
+  "summary": "Two victims in a Pelican Valley swamp cabin with a phone on the ground showing a Skunk Ape attack.",
+  "where": "Swamp cabin in Pelican Valley.",
+  "who": "Either",
+  "what_it_is": "Found-footage cryptid Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-005",
+  "name": "Easter Egg: Satan",
+  "summary": "Midnight biker drink in Port Gellhorn leading to a campfire portal encounter against Satan.",
+  "where": "Port Gellhorn.",
+  "when": "Midnight.",
+  "who": "Either",
+  "steps": [
+   "Meet and drink with the bikers at midnight.",
+   "Wait for the van to arrive and watch the campfire.",
+   "Step into the portal and fight Satan."
+  ],
+  "what_it_is": "Supernatural boss/encounter Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-006",
+  "name": "Easter Egg: Lucia Possessed",
+  "summary": "An abandoned factory in Capri tied to a paranormal possession secret.",
+  "where": "Abandoned factory in Capri.",
+  "who": "Lucia",
+  "what_it_is": "Paranormal Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-007",
+  "name": "Easter Egg: Killer Whale",
+  "summary": "Killer whale sighting/encounter off Catalan Key.",
+  "where": "Catalan Key waters.",
+  "who": "Either",
+  "what_it_is": "Marine wildlife Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-008",
+  "name": "Easter Egg: Sex Doll Warehouse",
+  "summary": "A Vice Decor District warehouse filled with dolls, with robotic versions appearing at night.",
+  "where": "Warehouse in Vice Decor District.",
+  "when": "Night (robot dolls).",
+  "who": "Either",
+  "what_it_is": "Creepy prop/horror Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-009",
+  "name": "Easter Egg: SOS Phone Video",
+  "summary": "SOS distress phone video find on Bobcat Key.",
+  "where": "Bobcat Key.",
+  "who": "Either",
+  "what_it_is": "Found-footage Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-010",
+  "name": "Easter Egg: Haunted Marbelle Hotel",
+  "summary": "Mannequins, self-opening doors, whispers, and power blackouts inside Crosstown's hotel.",
+  "where": "Marbelle Hotel, Crosstown.",
+  "who": "Either",
+  "what_it_is": "Haunted building Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-011",
+  "name": "Easter Egg: Moreau Watchtower",
+  "summary": "Fire watchtower in Moreau playing unsettling radio audio at night as part of a wider mystery.",
+  "where": "Watchtower in Moreau.",
+  "when": "Night.",
+  "who": "Either",
+  "what_it_is": "Mystery/audio Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-012",
+  "name": "Easter Egg: Mineshaft Carcasses",
+  "summary": "Blood-soaked fruit and carcass piles near a broken ladder inside a Moreau mineshaft.",
+  "where": "Mineshaft near a broken ladder, Moreau.",
+  "who": "Either",
+  "what_it_is": "Environmental horror Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-013",
+  "name": "Easter Egg: QR Code (Real Website)",
+  "summary": "Scannable QR code in Vice City that opens an external real-world website.",
+  "where": "Vice City.",
+  "who": "Either",
+  "what_it_is": "QR code Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-014",
+  "name": "Easter Egg: Bugstar Van",
+  "summary": "A Los Santos Bugstar van parked beside a fumigation tent in Capri.",
+  "where": "Fumigation site in Capri.",
+  "who": "Either",
+  "what_it_is": "Series callback Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-016",
+  "name": "Dexter's Garage",
+  "summary": "Key Lento garage staged as a serial killer kill room with plastic wrap and tools.",
+  "where": "Garage in Key Lento.",
+  "who": "Either",
+  "what_it_is": "TV reference Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-017",
+  "name": "Abandoned Semi-Submersible",
+  "summary": "Submerged/abandoned craft in Grassrivers holding a corpse and drugs inside a hatch.",
+  "where": "Grassrivers.",
+  "who": "Either",
+  "what_it_is": "Environmental smuggling Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-018",
+  "name": "Flamingo Garage Lounge",
+  "summary": "Break into a Key Lento garage to find a lounge with lawn flamingos hanging from the ceiling.",
+  "where": "Garage in Key Lento.",
+  "who": "Either",
+  "steps": [
+   "Break into the garage.",
+   "Inspect the lounge area and hanging lawn flamingos."
+  ],
+  "what_it_is": "Visual/prop Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-019",
+  "name": "Alien Encounter (Abandoned Building)",
+  "summary": "Code-locked room in Hamlet where turning lights blue is reported to boost stats.",
+  "where": "Abandoned building in Hamlet.",
+  "who": "Either",
+  "steps": [
+   "Enter the abandoned building.",
+   "Input the door code variation (reported as 1243 or 4312 by players).",
+   "Set all lights to blue."
+  ],
+  "reward": "Reported boost to all three stats.",
+  "what_it_is": "Puzzle/stat-boost Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Best after abduction/dream sequence per sheet notes; pending YouTube verification."
+ },
+ {
+  "id": "easter-egg-020",
+  "name": "Gary's Not the Only One",
+  "summary": "Locked Key Lento shed hiding another hat-wearing adult alligator.",
+  "where": "Locked shed in Key Lento.",
+  "who": "Either",
+  "what_it_is": "Wildlife gag Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-025",
+  "name": "Brian and Lori's House",
+  "summary": "Key Lento residence referencing the ending of Hey Arnold.",
+  "where": "Key Lento.",
+  "who": "Either",
+  "what_it_is": "Animated TV callback Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ },
+ {
+  "id": "easter-egg-026",
+  "name": "Domestobot",
+  "summary": "Secret door visible from under the highway on Westbrook Dr.",
+  "where": "Under the highway on Westbrook Dr.",
+  "who": "Either",
+  "steps": [
+   "Locate the door visible beneath the highway on Westbrook Dr.",
+   "Open the door."
+  ],
+  "what_it_is": "Hidden interior/prop Easter egg.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://docs.google.com/spreadsheets/d/1hnx7IrKUbAfVfhK1BU_Xl1iAXN_pGb8YUcySaTHAwZ4/edit",
+    "note": "entries-tier1 baseline entry"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Pending direct YouTube timestamp verification."
+ }
+]

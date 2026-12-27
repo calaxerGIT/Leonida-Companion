@@ -1,0 +1,167 @@
+[
+ {
+  "id": "new",
+  "name": "Arthur Morgan's Hat (Genuine Cowboy Hat)",
+  "summary": "Buy a dark brown rope-trimmed cowboy hat matching Arthur Morgan's at a Port Gellhorn yard sale for $35.",
+  "where": "Yard sale south of Moses' Garage in Port Gellhorn (look for balloons; on a guitar case out back).",
+  "when": "Available from the start; typically found in Chapter 2.",
+  "who": "Either",
+  "needs": "$35",
+  "steps": [
+   "Head south from Moses' Garage in Port Gellhorn until you spot balloons for a yard sale.",
+   "Go behind the sale area and pick up the cowboy hat off the guitar case."
+  ],
+  "reward": "Equippable Genuine Cowboy Hat in your wardrobe.",
+  "what_it_is": "Red Dead Redemption 2 protagonist Arthur Morgan's hat.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.rockpapershotgun.com/gta-6-red-dead-redemption-references-arthur-morgan-hat",
+    "note": "Location, balloons, guitar case, and $35 purchase details"
+   },
+   {
+    "url": "https://www.ign.com/articles/gta-6-red-redemption-2-easter-eggs-secrets-details",
+    "note": "Confirms Port Gellhorn yard sale and wardrobe availability"
+   }
+  ],
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "Ride 'Em Chihuahua (Tiny Arthur Morgan Doll)",
+  "summary": "Spot a chihuahua carrying an Arthur Morgan-style cowboy doll on its back at Frontier Adventure Golf.",
+  "where": "Frontier Adventure Golf course, Leonard County.",
+  "who": "Either",
+  "reward": "None; visual wildlife Easter egg.",
+  "what_it_is": "Red Dead Redemption 2 callback on a mini-golf dog.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.rockpapershotgun.com/gta-6-red-dead-redemption-references-arthur-morgan-hat",
+    "note": "Confirms Ride 'Em Chihuahua at Frontier Adventure Golf"
+   }
+  ],
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "The Cowboy's Prayer is to Die Young",
+  "summary": "Read an in-game Western novel referencing Blackwater and Red Dead Redemption 2 outlaw Flaco Hernandez.",
+  "where": "Brian's Boat Works and Marina (by the mirror) or Grayson Motel in Lummox County.",
+  "who": "Either",
+  "reward": "None; lore/reading Easter egg.",
+  "what_it_is": "Dime-novel callback to Red Dead Redemption 2's 'The Noblest of Men, and a Woman'.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.ign.com/articles/gta-6-red-redemption-2-easter-eggs-secrets-details",
+    "note": "Mentions Grayson Motel copy and Flaco Hernandez/Blackwater lore"
+   },
+   {
+    "url": "https://www.rockpapershotgun.com/gta-6-red-dead-redemption-references-arthur-morgan-hat",
+    "note": "Notes Brian's Boat Works and Marina copy"
+   }
+  ],
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "Duke Arms Company (Ammu-Nation Boxes)",
+  "summary": "Inspect gun-store packaging in Ammu-Nation for Duke Arms Company labels and Roman numeral 1853 marks.",
+  "where": "Any Ammu-Nation store in Leonida (under counters).",
+  "who": "Either",
+  "reward": "None; universe-connection Easter egg.",
+  "what_it_is": "Callback to Red Dead Online's Duke 1853 Navy Revolver manufacturer.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.ign.com/articles/gta-6-red-redemption-2-easter-eggs-secrets-details",
+    "note": "Confirms Duke Arms packaging and MDCCCLIII markings"
+   }
+  ],
+  "confidence": "high",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "Trinity Apartments & Slice of Life (Dexter)",
+  "summary": "Visit Washington Island's Trinity Apartments and docks for rooftop crime-scene props and a boat resembling Dexter's.",
+  "where": "Trinity Apartments on Washington Island, Vice Beach (west of the paint shop).",
+  "who": "Either",
+  "steps": [
+   "Explore the pool courtyard at Trinity Apartments.",
+   "Climb onto the roof to inspect toolboxes, rope, gloves, syringe, and knife.",
+   "Check the docks beside the complex for a moored boat matching Dexter's Slice of Life."
+  ],
+  "reward": "Visual references; boat can be boarded.",
+  "what_it_is": "Dexter TV series homage.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://mobalytics.gg/gamebase/guides/grand-theft-auto-6-easter-eggs",
+    "note": "Courtyard, roof tools, and moored boat details"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Compare with easter-egg-003 (Dexter's Apartment) in entries-tier1."
+ },
+ {
+  "id": "new",
+  "name": "Vincent from Collateral (Taxi Fare)",
+  "summary": "Pick up a grey-haired suited passenger while offering taxi rides for a Collateral-style line.",
+  "where": "Leonida streets during taxi/ride pickups.",
+  "who": "Either",
+  "reward": "None; dialogue Easter egg.",
+  "what_it_is": "Nod to Tom Cruise's hitman Vincent in Collateral.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.middleeastgamer.com/gta-6-movie-references/",
+    "note": "Reports the Collateral taxi passenger reference"
+   }
+  ],
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "The Ring Ghost (East Lummox Fog)",
+  "summary": "Drive foggy roads in East Lummox County at night for a chance at a pale wet-haired passenger.",
+  "where": "Foggy roads in East Lummox County.",
+  "when": "Night, foggy weather.",
+  "who": "Either",
+  "reward": "None; horror Easter egg.",
+  "what_it_is": "Reference to The Ring.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.middleeastgamer.com/gta-6-movie-references/",
+    "note": "Reports bonnet-to-passenger-seat encounter"
+   }
+  ],
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "id": "new",
+  "name": "Wild Hog Point Radio Tower & Watchtowers",
+  "summary": "Check abandoned towers and logbooks for static broadcasts, scrawled alien notes, and watchtower mystery clues.",
+  "where": "Moreau watchtowers and Wild Hog Point abandoned radio tower.",
+  "when": "Night/3:00 AM static reported by players.",
+  "who": "Either",
+  "reward": "Unconfirmed; mystery/lore clues.",
+  "what_it_is": "Environmental mystery spanning fire watchtowers and radio towers.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "https://www.reddit.com/r/GTAVIMystery/comments/1ydodlb/watchtower_easter_egg_theories/",
+    "note": "Community notes on logbooks, 3:00 AM static, and tower clues"
+   }
+  ],
+  "confidence": "low",
+  "notes": "Cross-check with easter-egg-011 (Moreau Watchtower) in entries-tier1."
+ }
+]

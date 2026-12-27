@@ -1,0 +1,224 @@
+[
+ {
+  "id": "fe-alien-abduction",
+  "name": "Alien Abduction",
+  "summary": "Investigate an abandoned car at 2:00 AM near Port Gellhorn to trigger a UFO abduction and start the main alien questline.",
+  "where": "Roadside beside Port Gellhorn; look for an abandoned car with headlights pointing into the woods.",
+  "when": "Night, starting right at 2:00 AM.",
+  "who": "Either",
+  "steps": [
+   "Arrive along the road beside Port Gellhorn just before 2:00 AM.",
+   "Drive until you spot an abandoned car on the roadside.",
+   "Follow the car's headlights into the woods toward a bright light.",
+   "Watch the UFO drop a woman onto the ground and agree to help retrieve her car.",
+   "Walk back to her car to trigger the abduction; you wake up days later in daytime and receive a call from Lucia."
+  ],
+  "reward": "Unlocks 'The Truth Is Out There' trophy and enables the Alien Nightmare sequence.",
+  "what_it_is": "Opening encounter of the hidden GTA VI UFO/alien questline.",
+  "tips": "Come right before 2:00 AM so you can drive the stretch as the clock turns.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=G7S5S81xybM&t=24s",
+    "note": "Shows the 2:00 AM Port Gellhorn roadside car and abduction"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=_VUTqSNkj-g&t=4s",
+    "note": "Confirms trophy unlock after first UFO encounter"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Current sheet lists Gellhorn International Raceway; video shows the road beside Port Gellhorn."
+ },
+ {
+  "id": "fe-alien-nightmare",
+  "name": "Alien Nightmare",
+  "summary": "Sleep after being abducted to enter a dream spaceship, solve the randomized keypad and milk puzzles, and get the code for the real bunker.",
+  "where": "Any safehouse/apartment bed, followed by the dream spaceship sequence.",
+  "when": "After completing the roadside UFO abduction; sleep repeatedly (can take 1 to 10+ in-game nights).",
+  "who": "Same character who was abducted",
+  "needs": "Prior completion of the roadside UFO abduction.",
+  "steps": [
+   "Go to your apartment or house and sleep repeatedly until the alien nightmare dream triggers.",
+   "Walk through the black circle portal into the alien egg room.",
+   "Slowly crouch-walk past the eggs (stay left) so too many don't explode and reset you.",
+   "Walk through the light circle and black portal into the planet room, then inspect Earth to note the building location.",
+   "Head past the planets to the keypad, read the randomized bars/lines above it, and enter your unique 4-digit code.",
+   "At the control panel, press the buttons until all four lights match (blue/green), then pull the lever.",
+   "Enter the left door (cow room), grab the glass of milk, exit, and place it inside the rightmost room (skip the middle room)."
+  ],
+  "reward": "Reveals your unique 4-digit keypad code (saved to your notes) and leads to the underground bunker mission.",
+  "what_it_is": "Middle dream sequence of the hidden alien abduction questline.",
+  "tips": "Do not enter the middle door or you will catch on fire. Your 4-digit code is unique per playthrough—remember it for the bunker.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=G7S5S81xybM&t=80s",
+    "note": "Full dream walkthrough including eggs, keypad, and milk puzzle"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=_VUTqSNkj-g&t=14s",
+    "note": "Confirms crouch-sneaking, bar code, and note-saving behavior"
+   }
+  ],
+  "confidence": "high",
+  "notes": "After waking up, go to the bunker near the airport, use a snap gun and the same 4-digit code, repeat the milk puzzle, rescue the baby alien, and escape the gas to unlock max Health, Stamina, and Focus."
+ },
+ {
+  "id": "fe-ufo-watcher",
+  "name": "UFO Watcher",
+  "summary": "A roadside stargazer in Ambrosia waiting for UFOs with a camera headlamp, beers, and a bong.",
+  "where": "By the side of the road near Ambrosia Raceway Park, Ambrosia.",
+  "who": "Either",
+  "reward": "None confirmed; ambient encounter.",
+  "what_it_is": "Ambient alien-believer encounter.",
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=PG3VTP1Q_jw&t=0s",
+    "note": "Confirms location near Ambrosia Raceway Park and props"
+   }
+  ],
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "id": "fe-satellite-crash-site",
+  "name": "Satellite Crash Site",
+  "summary": "Follow the smoke after Bud watches a burning satellite crash into the woods/hillside at night.",
+  "where": "Countryside by the train tracks / Port Gellhorn area (follow the smoke from Bud's night encounter).",
+  "when": "Night, during the random encounter with Bud.",
+  "who": "Either",
+  "steps": [
+   "Meet Bud by his truck/the train tracks at night.",
+   "Wait as a burning object streaks across the sky and crashes into the nearby woods/hillside.",
+   "Follow the smoke to the wreckage (a satellite with a dish and blue solar panel).",
+   "Watch Bud rush up and touch the electronics, getting shocked to the ground."
+  ],
+  "reward": "Small Focus boost reported in one source; another reports no confirmed reward.",
+  "what_it_is": "A fake-out 'UFO' crash that turns out to be a fallen satellite.",
+  "tips": "Bud's outcome varies by run—he can either survive the shock or die.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=1o1dJLh-DgQ&t=0s",
+    "note": "Countryside train tracks at night, Bud gets blasted, small Focus boost"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=6bgTMbbxRIs&t=0s",
+    "note": "Confirms satellite dish/solar panel and varying survival outcome"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Sources disagree on whether there is a small Focus boost or no reward."
+ },
+ {
+  "id": "fe-guy-waiting-for-aliens",
+  "name": "Guy Waiting for Aliens",
+  "summary": "A UFO believer named Bud waits by his pickup truck at night yelling for aliens, triggering a satellite crash.",
+  "where": "Near Port Gellhorn (first-meet location disputed: Port Gellhorn vs a Lummox meditation spot).",
+  "when": "Night.",
+  "who": "Either",
+  "steps": [
+   "Find Bud standing on/by his pickup truck at night.",
+   "Hang around as he yells at the sky until the burning satellite crashes nearby.",
+   "Follow him to the crash site to conclude the encounter."
+  ],
+  "reward": "Leads directly into the Satellite Crash Site encounter.",
+  "what_it_is": "Random encounter with UFO hunter Bud.",
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=BJukf6rJADc&t=0s",
+    "note": "Bud stands on his pickup at night near Port Gellhorn"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=6bgTMbbxRIs&t=0s",
+    "note": "Notes first-meet location is disputed between Port Gellhorn and Lummox"
+   }
+  ],
+  "confidence": "medium",
+  "notes": "Current sheet lists Saint Attaway Islands; YouTube sources place Bud near Port Gellhorn/Lummox."
+ },
+ {
+  "id": "lead-ufo-snipers",
+  "name": "UFO Snipers",
+  "summary": "Watch a nighttime rooftop sniper scene beneath a passing UFO in Washington Beach to loot three free unique sniper rifles.",
+  "where": "Open top deck of the parking garage beside Aichi Condominiums on Northside Ave, Washington Beach, Vice City.",
+  "when": "Night, roughly 9:00 PM to 3:00 AM.",
+  "who": "Either",
+  "steps": [
+   "Go to the open top deck of the Aichi Condominiums parking garage at night.",
+   "Wait by the paranoid man next to his blue convertible as his phone call plays out.",
+   "Watch the snipers fire and the UFO streak across the skyline.",
+   "Loot the three nearby rooftops (within ~100 yards): IAA SMS-01 (Aichi Condominiums roof), FIB SM-69, and suppressed Internal Affairs FF-SR (helipad roof next to a phone with the final video)."
+  ],
+  "reward": "3 free unique sniper rifles: IAA SMS-01, FIB SM-69, and Internal Affairs FF-SR (suppressed), plus unlocked blue convertible.",
+  "what_it_is": "A nighttime UFO/sniper mystery encounter.",
+  "tips": "Rifles only spawn after the scene plays out. Stow one rifle before picking up the next. Police respond quickly.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=gZBf6GZ90iI&t=0s",
+    "note": "Full steps and all three sniper locations"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=faQnw9RW7eM&t=0s",
+    "note": "Confirms tower details, phone video, and stowing tip"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Guides agree on the three rifle names, though they slightly disagree on which of the two neighboring towers holds FIB SM-69 vs Internal Affairs FF-SR."
+ },
+ {
+  "id": "lead-bigfoot-prankster",
+  "name": "Bigfoot Prankster",
+  "summary": "Use the coin viewing telescope at the Emerald Springs scenic viewpoint for a jump-scare from a man in a Bigfoot suit.",
+  "where": "Scenic viewpoint with coin telescope in Emerald Springs, Kelly County.",
+  "who": "Either",
+  "steps": [
+   "Head to the scenic viewpoint in Emerald Springs, Kelly County.",
+   "Walk up to the coin telescope and look through it.",
+   "Watch the man in a Bigfoot suit jump out to scare you."
+  ],
+  "reward": "None confirmed; jump-scare Easter egg.",
+  "what_it_is": "A prankster dressed as Bigfoot (similar to Florida's 1948 Clearwater giant penguin tracks hoax).",
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=l3sPwHbu1I4&t=0s",
+    "note": "Shows Emerald Springs coin telescope trigger"
+   }
+  ],
+  "confidence": "medium",
+  "notes": ""
+ },
+ {
+  "id": "lead-demon-summoning",
+  "name": "Demon Summoning Ritual",
+  "summary": "Place a knocked-out body on a blood pentagram in an abandoned Capri warehouse, survive hallucinations, and burn the demon.",
+  "where": "Abandoned warehouse on the northwest side of Tortoise Lake (west of Top Fun Drones), northern Capri.",
+  "who": "Either (hallucinations differ for Jason vs Lucia)",
+  "needs": "Fists (to knock someone out quietly) and fire (Molotovs in the room or gas can by the altar).",
+  "steps": [
+   "Find the abandoned warehouse northwest of Tortoise Lake in Capri.",
+   "Read the journal on the altar beside the blood pentagram ('The only escape is to burn.').",
+   "Knock out (do not kill) a nearby worker with your fists to avoid cops, carry him in, and drop him on the outline.",
+   "After the lights die and candles ignite, follow your partner's screams upstairs and break free via the prompt.",
+   "Return downstairs to face the risen demon; bullets won't hurt it, so burn it with a Molotov or the gas can."
+  ],
+  "reward": "Hidden trophy reported by one source; no unique weapon or cash reward reported.",
+  "what_it_is": "A supernatural horror/ritual Easter egg.",
+  "tips": "Do not shoot the worker you bring in (gunfire alerts police), and use fire rather than bullets on the demon.",
+  "missable": false,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=qTbkwEaiglU&t=0s",
+    "note": "Full steps including northwest Tortoise Lake location and Molotov kill"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=cVButpOBX6c&t=0s",
+    "note": "Confirms journal text, fist knockout, and gas can/Molotov"
+   }
+  ],
+  "confidence": "high",
+  "notes": "One source (Off Radar Six) reports a hidden trophy; another reports no weapon/cash reward."
+ }
+]

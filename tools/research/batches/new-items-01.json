@@ -1,0 +1,35 @@
+[
+ {
+  "id": "new",
+  "name": "Freddie Gibbs Easter Egg (Secret Bunker)",
+  "summary": "Break into rapper Freddie Gibbs's doomsday bunker in North Leonard County, pass his retest, and survive a hurricane for cash and his G-Wagon.",
+  "where": "Hidden doomsday bunker compound in Ripe Pickings Grove, North Leonard County (north of Lake Leonida).",
+  "who": "Either (Lucia gets bonus pajamas clothing item)",
+  "needs": "Silenced weapon recommended for drones; tall truck or nearby bulldozer for the second infiltration.",
+  "steps": [
+   "Go to the compound's front gate and drive around to the back.",
+   "Climb the water tower and hop the railing onto the shed roof to bypass the fence.",
+   "Use your special ability briefly to spot red landmines, shoot down the exploding drones, and try the bunker door to meet Freddie.",
+   "Wait about 3 in-game days until Freddie texts you to retest his defenses.",
+   "Return; the water tower ladder is blocked and the intercom is mined, so park a tall truck (or the nearby bulldozer) by the fence and hop over.",
+   "Dodge mines, shoot down 5 drones, and reach the bunker door (you'll get shocked) to trigger the cutscene.",
+   "When the hurricane warning hits the TV, choose to STAY until the storm passes."
+  ],
+  "reward": "$10,000 (one short reports $5,000), Freddie's special Benefactor truck (G-Wagon), permanent unlock of Hurricane weather across Leonida, plus bonus pajamas if played as Lucia.",
+  "what_it_is": "Cameo Easter egg featuring rapper Freddie Gibbs as a doomsday prepper.",
+  "tips": "You must choose to stay during the hurricane warning to unlock the rewards and Hurricane weather.",
+  "missable": true,
+  "sources": [
+   {
+    "url": "http://www.youtube.com/watch?v=ApLlMPMUf9A&t=15s",
+    "note": "Full walkthrough of both break-ins, defenses, hurricane, and rewards"
+   },
+   {
+    "url": "http://www.youtube.com/watch?v=din0ZfwjNsQ&t=0s",
+    "note": "Confirms Ripe Pickings Grove, North Leonard County and G-Wagon reward"
+   }
+  ],
+  "confidence": "high",
+  "notes": "Cash payout reported as $10,000 in Fresh Gaming's full walkthrough and $5,000 in FiveTV-Show's short."
+ }
+]
